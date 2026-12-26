@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Sunny Cafe — Best Cafe in Kahrai, Agra | Coffee, Cold Brew &amp; Snacks</title>
+  <meta name="description" content="Visit Sunny Cafe at Shop 4, Rama Complex, Maruti City Rd, Kahrai, Agra. Enjoy freshly brewed coffee, iced cold brew, and crispy sandwiches. Rated 5.0 stars across 450+ reviews. Call 079020 51157." />
+  <meta name="keywords" content="Sunny Cafe Agra, cafe in Kahrai Agra, coffee shop Maruti City Rd, best cafe near Rama Complex Agra, cold brew Agra, sandwiches cafe Agra" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Sunny Cafe" />
+  <link rel="canonical" href="https://<your-username>.github.io/sunny-cafe-demo/" />
+
+  <!-- Open Graph / WhatsApp / Facebook Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sunny Cafe — Kahrai, Agra | 5.0★ Rated Cafe" />
+  <meta property="og:description" content="Warm brews, cold coffee &amp; fresh snacks at Shop 4, Rama Complex, Maruti City Rd, Kahrai, Agra. 450+ happy reviews!" />
+  <meta property="og:url" content="https://<your-username>.github.io/sunny-cafe-demo/" />
+  <meta property="og:image" content="https://<your-username>.github.io/sunny-cafe-demo/assets/hero-coffee.jpg" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sunny Cafe — Kahrai, Agra" />
+  <meta name="twitter:description" content="Rated 5.0 stars across 450+ reviews. Fresh coffee, cold brew &amp; sandwiches on Maruti City Rd, Agra." />
+  <meta name="twitter:image" content="https://<your-username>.github.io/sunny-cafe-demo/assets/hero-coffee.jpg" />
+
+  <!-- Local SEO Schema (JSON-LD) for Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Sunny Cafe",
+    "image": "https://<your-username>.github.io/sunny-cafe-demo/assets/hero-coffee.jpg",
+    "telephone": "+91-7902051157",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop 4, Rama Complex, Maruti City Rd, Kahrai",
+      "addressLocality": "Agra",
+      "addressRegion": "UP",
+      "postalCode": "282004",
+      "addressCountry": "IN"
+    },
+    "servesCuisine": ["Coffee", "Cold Brew", "Sandwiches", "Cafe Snacks"],
+    "priceRange": "₹₹",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "450"
+    }
+  }
+  </script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    :root {
+      --bg: #fdf8f3;
+      --surface: #ffffff;
+      --ink: #291d16;
+      --muted: #6e5849;
+      --accent: #d97706;
+      --accent-dark: #b45309;
+      --cream: #fef3c7;
+      --border: #eadbc8;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 8%;
+      background: rgba(253, 248, 243, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .logo {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .sun-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #fde68a, var(--accent));
+      box-shadow: 0 0 12px rgba(217, 119, 6, 0.55);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.93rem;
+    }
+    nav a:hover { color: var(--ink); }
+
+    .btn, .btn-small, .btn-outline {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 10px;
+      transition: 0.2s ease;
+    }
+    .btn, .btn-small {
+      background: var(--accent);
+      color: #ffffff !important;
+      box-shadow: 0 8px 20px rgba(217, 119, 6, 0.25);
+    }
+    .btn:hover, .btn-small:hover {
+      background: var(--accent-dark);
+      transform: translateY(-2px);
+    }
+    .btn { padding: 0.8rem 1.5rem; }
+    .btn-small { padding: 0.48rem 1rem; font-size: 0.88rem; }
+
+    .btn-outline {
+      border: 1.5px solid var(--border);
+      color: var(--ink);
+      background: var(--surface);
+      padding: 0.78rem 1.4rem;
+    }
+    .btn-outline:hover { background: var(--cream); }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 3rem;
+      padding: 4.5rem 8%;
+      background-image: radial-gradient(var(--border) 1.2px, transparent 1.2px);
+      background-size: 22px 22px;
+    }
+
+    .hero-copy { flex: 1 1 340px; }
+    .rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--cream);
+      border: 1px solid #fcd34d;
+      color: #78350f;
+      padding: 0.38rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero-copy h1 {
+      font-size: 3rem;
+      line-height: 1.12;
+      letter-spacing: -0.8px;
+      margin-bottom: 1rem;
+    }
+    .hero-copy h1 span {
+      background: linear-gradient(90deg, #b45309, #f59e0b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-copy p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 500px;
+      margin-bottom: 1.7rem;
+    }
+    .hero-actions { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+
+    .hero-media {
+      flex: 1 1 340px;
+      position: relative;
+      max-width: 440px;
+      width: 100%;
+    }
+    .hero-media img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      border-radius: 22px;
+      display: block;
+      box-shadow: 0 24px 48px rgba(41, 29, 22, 0.2);
+      border: 3px solid var(--surface);
+    }
+    .float-badge {
+      position: absolute;
+      background: var(--surface);
+      color: var(--ink);
+      padding: 0.65rem 0.95rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 26px rgba(41, 29, 22, 0.14);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+    .badge-tl { top: 14px; left: -12px; }
+    .badge-br { bottom: 14px; right: -12px; }
+
+    .section { padding: 4.5rem 8%; }
+    .section.white {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .section h2 { font-size: 2.1rem; text-align: center; margin-bottom: 0.4rem; }
+    .section .sub { text-align: center; color: var(--muted); margin-bottom: 2.4rem; }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 28px rgba(41, 29, 22, 0.08);
+    }
+    .card img {
+      width: 100%;
+      height: 185px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-body { padding: 1.2rem 1.3rem 1.4rem; }
+    .card-body h3 { margin-bottom: 0.35rem; }
+    .card-body p { color: var(--muted); font-size: 0.93rem; }
+
+    .review-summary {
+      max-width: 780px;
+      margin: 0 auto 2rem;
+      background: var(--cream);
+      border: 1px solid #fcd34d;
+      border-radius: 16px;
+      padding: 1.3rem 1.6rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .review-summary strong { font-size: 1.5rem; color: #78350f; }
+
+    .quote-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.4rem;
+    }
+    .stars { color: #f59e0b; font-weight: 800; margin-bottom: 0.5rem; }
+    .quote-card p { color: var(--muted); font-size: 0.94rem; margin-bottom: 0.7rem; }
+    .quote-card span { font-size: 0.82rem; font-weight: 700; color: var(--ink); }
+
+    .visit-box {
+      background: #291d16;
+      color: #fff7ed;
+      border-radius: 22px;
+      padding: 2.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      align-items: center;
+    }
+    .visit-box h2 { text-align: left; color: #fde68a; margin-bottom: 0.6rem; }
+    .visit-box p { color: #e7d5c5; margin-bottom: 0.8rem; font-size: 0.96rem; }
+
+    .map-tile {
+      background: linear-gradient(145deg, #3f2d22, #1c130e);
+      border: 1px solid #5c4333;
+      border-radius: 16px;
+      padding: 1.5rem;
+    }
+    .pin {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.8rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.8rem 8%;
+      background: #1b120d;
+      color: #d6c3b3;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero-copy h1 { font-size: 2.25rem; }
+      .badge-tl { left: 8px; }
+      .badge-br { right: 8px; }
+      .visit-box { padding: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo"><span class="sun-dot"></span> Sunny Cafe</div>
+    <nav aria-label="Main navigation">
+      <a href="#highlights">Menu Highlights</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Location</a>
+      <a href="tel:07902051157" class="btn-small">Call Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="rating-pill">★ 5.0 Rated · 450+ Happy Reviews</div>
+        <h1>Warm Brews &amp; <span>Sunny Vibes</span> in Agra</h1>
+        <p>Your neighborhood hangout spot in Kahrai for rich coffees, quick bites, and cozy conversations—loved by hundreds of locals.</p>
+        <div class="hero-actions">
+          <a href="tel:07902051157" class="btn">Reserve / Call: 079020 51157</a>
+          <a href="#visit" class="btn-outline">Get Directions</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="float-badge badge-tl">☕ Freshly Roasted</div>
+        <img src="./assets/hero-coffee.jpg" alt="Fresh latte art coffee cup served at Sunny Cafe in Kahrai, Agra" />
+        <div class="float-badge badge-br">📍 Rama Complex, Kahrai</div>
+      </div>
+    </section>
+
+    <section id="highlights" class="section white">
+      <h2>Menu Highlights</h2>
+      <p class="sub">Favorites from Sunny Cafe at Rama Complex, Maruti City Rd.</p>
+      <div class="grid-3">
+        <article class="card">
+          <img src="./assets/hero-coffee.jpg" alt="Hot espresso and latte art at Sunny Cafe Agra" loading="lazy" />
+          <div class="card-body">
+            <h3>Espresso &amp; Lattes</h3>
+            <p>Balanced roast profiles and velvety milk foam prepared fresh to order.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./assets/iced-coffee.jpg" alt="Chilled iced coffee and cold brew glass at Sunny Cafe" loading="lazy" />
+          <div class="card-body">
+            <h3>Iced Coffee &amp; Cold Brew</h3>
+            <p>Chilled pours for warm Agra afternoons and quick catch-ups.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./assets/sandwich.png" alt="Fresh toasted club sandwiches platter at Sunny Cafe Kahrai" loading="lazy" />
+          <div class="card-body">
+            <h3>Sandwiches &amp; Snacks</h3>
+            <p>Crisp bites ideal for evening cravings, study sessions, and groups.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <h2>Loved by Agra</h2>
+      <p class="sub">Consistent taste and welcoming service reflected in local feedback.</p>
+
+      <div class="review-summary">
+        <div>
+          <strong>450 Reviews</strong>
+          <div style="color:#6e5849; font-size:0.92rem;">Almost all guests rating 5 stars</div>
+        </div>
+        <div class="stars" style="font-size:1.35rem; margin:0;">★★★★★ 5.0 / 5</div>
+      </div>
+
+      <div class="grid-3">
+        <div class="quote-card">
+          <div class="stars">★★★★★</div>
+          <p>"Best chill spot around Kahrai. Drinks come out fast and the vibe is super comfortable."</p>
+          <span>— Local Regular, Agra</span>
+        </div>
+        <div class="quote-card">
+          <div class="stars">★★★★★</div>
+          <p>"Clean place, polite staff, and great value for money with friends."</p>
+          <span>— Verified Visitor</span>
+        </div>
+        <div class="quote-card">
+          <div class="stars">★★★★★</div>
+          <p>"Easy to spot on Maruti City Rd—definitely worth stopping by again."</p>
+          <span>— Weekend Guest</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="section white">
+      <div class="visit-box">
+        <div>
+          <h2>Visit Sunny Cafe</h2>
+          <p><strong>Address:</strong> Shop 4, Rama Complex, Maruti City Rd, Kahrai, Agra, Uttar Pradesh 282004</p>
+          <p><strong>Phone:</strong> <a href="tel:07902051157" style="color:#fde68a; font-weight:700;">079020 51157</a></p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Shop+4+Rama+Complex+Maruti+City+Rd+Kahrai+Agra+282004" target="_blank" rel="noopener" class="btn">Open in Google Maps</a>
+        </div>
+
+        <div class="map-tile">
+          <span class="pin">● Sunny Cafe Pin</span>
+          <div style="font-weight:700; font-size:1.05rem; margin-bottom:0.35rem;">Shop 4, Rama Complex</div>
+          <div style="color:#d6c3b3; font-size:0.9rem;">Maruti City Rd, Kahrai, Agra, UP 282004</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Sunny Cafe · Shop 4, Rama Complex, Kahrai, Agra · 079020 51157
+  </footer>
+
+</body>
+</html>
